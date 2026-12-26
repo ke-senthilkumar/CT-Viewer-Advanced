@@ -8,3 +8,5 @@ The + and - buttons helps to zoom.
 
 After the zoom operation, move the slider for the new isocenter slice and use he Green crosshair for the isocenter position. Move the mouse very slowly while using the crosshair !
 
+
+![DCM2DCM Logo](https://github.com/ke-senthilkumar/CT-Viewer-Advanced/blob/main/CT_Adv.png)
